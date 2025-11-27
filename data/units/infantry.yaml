@@ -1,0 +1,12 @@
+# Infantry Units
+# Basic front-line combat units with balanced stats
+
+- type: swordsman
+  name: Swordsman
+  category: infantry
+  max_health: 100
+  attack: 12
+  defense: 10
+  upkeep:
+    wood: 1
+    iron: 1

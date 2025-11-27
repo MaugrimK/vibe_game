@@ -1,0 +1,34 @@
+# Economic Components
+# Components that produce resources for the faction
+
+- type: market
+  name: Market
+  cost_gold: 100
+  production:
+    gold: 15
+  support_contribution: 0
+  build_time: 0
+
+- type: mine
+  name: Mine
+  cost_gold: 150
+  production:
+    stone: 5
+  support_contribution: 0
+  build_time: 0
+
+- type: lumber_mill
+  name: Lumber Mill
+  cost_gold: 120
+  production:
+    wood: 5
+  support_contribution: 0
+  build_time: 0
+
+- type: forge
+  name: Forge
+  cost_gold: 180
+  production:
+    iron: 5
+  support_contribution: 0
+  build_time: 0

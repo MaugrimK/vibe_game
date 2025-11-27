@@ -1,0 +1,7 @@
+# Company Templates
+# Defines pre-configured company compositions that can be recruited
+
+- name: "Swordsman"
+  composition:
+    units: ["swordsman", "swordsman", "swordsman", "swordsman", "swordsman"]
+  cost: 250

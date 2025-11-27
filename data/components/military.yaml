@@ -1,0 +1,9 @@
+# Military Components
+# Components that provide military support (increase company limit)
+
+- type: barracks
+  name: Barracks
+  cost_gold: 200
+  production: {}
+  support_contribution: 2
+  build_time: 0

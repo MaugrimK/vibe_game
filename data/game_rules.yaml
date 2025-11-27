@@ -1,0 +1,45 @@
+# Game Rules Configuration
+# Defines core game mechanics, starting values, and balance parameters
+
+# Economy Rules
+economy:
+  starting_gold: 1000
+  starting_resources:
+    wood: 0
+    stone: 0
+    iron: 0
+    mana: 0
+  shortfall_penalty_per_unit: 1  # Gold penalty per unit of resource shortfall
+
+# Settlement Rules
+settlements:
+  base_construction_cost: 500
+  base_upgrade_cost: 300
+  max_upgrade_level: 5
+  component_slots_per_level:
+    1: 2
+    2: 3
+    3: 4
+    4: 5
+    5: 6
+
+# Zone Rules (placeholder for Phase 5)
+zones:
+  zone_of_supply_base_radius: 3
+  zone_of_supply_radius_per_level: 1
+  zone_of_population_base_radius: 5
+  zone_of_population_radius_per_level: 2
+  zone_of_control_base_radius: 2
+  healing_rate_per_tick: 5  # HP healed per tick in ZoS
+
+# Combat Rules (placeholder for Phase 6)
+combat:
+  base_damage_variance: 0.1  # +/- 10% random variance
+
+# AI Rules
+ai:
+  economy_boost_threshold: 500  # Build economy if gold < this
+  expansion_gold_threshold: 800  # Expand if gold >= this
+  expansion_safety_radius: 15.0  # Min distance from enemy companies
+  military_buffer: 2  # Keep companies >= enemy + buffer
+  attack_strength_ratio: 1.5  # Attack if strength >= enemy * ratio
